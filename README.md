@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | 4 | Лінійна регресія: прогноз вартості житла (California Housing) | [dz_topic_4_Fedotov_Oleksandr.ipynb](dz_topic_4_Fedotov_Oleksandr.ipynb) | R² 0.70, MAE 0.45, MAPE 0.25 |
 | 6 | Логістична регресія: прогноз дощу на завтра (Rain in Australia) | [dz_topic_6_Fedotov_Oleksandr.ipynb](dz_topic_6_Fedotov_Oleksandr.ipynb) | Accuracy 0.80, recall «Yes» 0.72 |
+| 8 | Метод kNN: прогноз заробітної плати | [dz_topic_8_Fedotov_Oleksandr.ipynb](dz_topic_8_Fedotov_Oleksandr.ipynb) | MAPE 4.81% на валідації |
 
 ## Запуск
 
@@ -21,7 +22,7 @@ pip install -r requirements.txt
 
 На Linux і macOS активація інша: `source .venv/bin/activate`.
 
-Далі відкрийте потрібний ноутбук у VS Code, виберіть ядро `.venv` і натисніть **Restart**, потім **Run All**. Під час першого запуску потрібен інтернет: ноутбуки самі завантажують набори даних (тема 4 через `scikit-learn`, тема 6 з Kaggle у папку `data`, вхід не потрібен).
+Далі відкрийте потрібний ноутбук у VS Code, виберіть ядро `.venv` і натисніть **Restart**, потім **Run All**. Під час першого запуску потрібен інтернет: ноутбуки самі завантажують набори даних (тема 4 через `scikit-learn`, тема 6 з Kaggle у папку `data`, вхід не потрібен, тема 8 з GitHub-репозиторію курсу).
 
 ## Як додати нове завдання
 
